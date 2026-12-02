@@ -7,15 +7,9 @@ cask "todoradar" do
   desc "선호도·긴급성·난이도를 거미집 차트로 채점해 할일 우선순위를 정하는 앱"
   homepage "https://bemoregt.github.io/todoradar/"
 
-  depends_on macos: ">= :sonoma"
+  depends_on macos: :sonoma
 
   app "TodoRadar.app"
-
-  postflight do
-    system_command "/usr/bin/xattr",
-                    args: ["-dr", "com.apple.quarantine", "#{appdir}/TodoRadar.app"],
-                    sudo: false
-  end
 
   zap trash: [
     "~/Library/Application Support/TodoRadar",
