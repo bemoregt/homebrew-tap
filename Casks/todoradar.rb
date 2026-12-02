@@ -11,6 +11,14 @@ cask "todoradar" do
 
   app "TodoRadar.app"
 
+  # Personal/ad-hoc-signed app, not notarized -- strip quarantine so Finder
+  # doesn't show the Gatekeeper "can't verify developer" block on first launch.
+  postflight do
+    system_command "/usr/bin/xattr",
+                    args: ["-dr", "com.apple.quarantine", "#{appdir}/TodoRadar.app"],
+                    sudo: false
+  end
+
   zap trash: [
     "~/Library/Application Support/TodoRadar",
   ]
