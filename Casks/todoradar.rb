@@ -1,6 +1,6 @@
 cask "todoradar" do
-  version "1.0.0"
-  sha256 "9407dbde61cbab7226b099f3d657c9e81138a26c624eb1e674fe66042d82744e"
+  version "1.0.1"
+  sha256 "94d5122bdb53fba5a1ed4e16214389bc03578c862588677fdc1bbb694d3476d6"
 
   url "https://github.com/bemoregt/todoradar/releases/download/v#{version}/TodoRadar.zip"
   name "TodoRadar"
