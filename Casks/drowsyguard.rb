@@ -1,6 +1,6 @@
 cask "drowsyguard" do
-  version "1.0.0"
-  sha256 "3f5eb51b91511363b86d63624b9e8f80bd17b4d2efb7463875fe2ef294386aee"
+  version "1.1.0"
+  sha256 "8a35fe358fe936c86b7c7eab0f28adca1c92fcfc007254637d8ca05c9e181e4d"
 
   url "https://github.com/bemoregt/drowsyguard/releases/download/v#{version}/DrowsyGuard.zip"
   name "DrowsyGuard"
