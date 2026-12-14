@@ -13,10 +13,11 @@ cask "noisefall" do
 
   # Personal/ad-hoc-signed app, not notarized -- strip quarantine so Finder
   # doesn't show the Gatekeeper "can't verify developer" block on first launch.
-  postflight do
-    system_command "/usr/bin/xattr",
-                   args: ["-dr", "com.apple.quarantine", "#{appdir}/NoiseFall.app"],
-                   sudo: false
+  postflight_steps do
+    run "/usr/bin/xattr",
+        args:           ["-dr", "com.apple.quarantine", "{{appdir}}/NoiseFall.app"],
+        writable_paths: ["NoiseFall.app"],
+        writable_base:  :appdir
   end
 
   zap trash: "~/Library/Preferences/com.bemoregt.noisefall.plist"
