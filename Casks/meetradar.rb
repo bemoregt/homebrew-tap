@@ -1,6 +1,6 @@
 cask "meetradar" do
   version "0.1.0"
-  sha256 :no_check # TODO: 첫 릴리즈(meetRadar.zip) 업로드 후 실제 sha256으로 교체하고 no_check 제거
+  sha256 "73faa6a6109f253612c54d86d7bc9a8862d079d1383b3b6c0255eaedaf62a06a"
 
   url "https://github.com/bemoregt/meetradar/releases/download/v#{version}/meetRadar.zip"
   name "meetRadar"
@@ -21,6 +21,6 @@ cask "meetradar" do
 
   zap trash: [
     "~/Library/Application Support/meetRadar",
-    "~/Library/Preferences/com.bemoregt.meetradar.plist",
+    "~/Library/Preferences/meetRadar.plist",
   ]
 end
