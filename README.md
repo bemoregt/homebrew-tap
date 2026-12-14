@@ -11,3 +11,4 @@ brew install --cask bemoregt/tap/todoradar
 - **todoradar** — [TodoRadar](https://github.com/bemoregt/todoradar): 거미집 차트로 할일 우선순위를 정하는 macOS 앱
 - **spotdiff** — [SpotDiff](https://github.com/bemoregt/spotdiff): 사진 한 장으로 틀린그림찾기 퍼즐을 만드는 macOS 앱
 - **artmask** — [ArtMask](https://github.com/bemoregt/artmask): 명화 속 입·눈·코를 카메라 얼굴로 실시간 자동 합성하는 macOS 앱
+- **drowsyguard** — [DrowsyGuard](https://github.com/bemoregt/drowsyguard): 카메라로 졸음을 감지해서 트랙패드 진동(또는 알림음)으로 깨워주는 macOS 앱
