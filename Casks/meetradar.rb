@@ -1,6 +1,6 @@
 cask "meetradar" do
-  version "0.1.0"
-  sha256 "73faa6a6109f253612c54d86d7bc9a8862d079d1383b3b6c0255eaedaf62a06a"
+  version "0.2.0"
+  sha256 "44c25341c4338cd9c18eb7172e88056c497025e9aba68c55279a71c2d23fd18d"
 
   url "https://github.com/bemoregt/meetradar/releases/download/v#{version}/meetRadar.zip"
   name "meetRadar"
